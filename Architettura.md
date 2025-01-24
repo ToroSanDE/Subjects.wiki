@@ -33,14 +33,17 @@ https://journals.openedition.org/diacronie/1151
 		Paola Lanaro, Venezia nell’ottocento: lo sviluppo del settore moda attraverso le guide commerciali, p. 109
 	
 	Adriana Castagnoli, L’imprenditoria femminile in Italia: studi e ricerche, p. 9
+
 	Adriana Castagnoli, L’imprenditoria femminile in Italia nell’ultimo mezzo secolo: idealtipi e autorappresentazione, p. 17
+		
 		in Le Imprenditrici italiane fra Ottocento E Novecento, Annali di storia dell’impresa, Vol. 18, Marsilio, 2007
 
 	Annali di storia dell’impresa
-		Biblioteca economica e giuridica
-		Monografie 338.09 ANN
+
+		Biblioteca economica e giuridica Monografie 338.09 ANN
 
 ESPOSIZIONI
+
 Fra le opere di carattere generale sulle esposizioni universali, cfr. 
 
 	GREENHALGH Paul, Ephemeral vistas: the expositions universelles, Great Exhibitions and World’s Fairs, 1851-1939, Manchester, Manchester University Press, 1988; 
@@ -61,9 +64,6 @@ Fra le opere di carattere generale sulle esposizioni universali, cfr.
 	
 	Liliane H. PÉREZ, Christiane DEMEULANAERE-DOUYÉRE, Les expositions universelles. Les identités au défi de la modernité, Rennes, Presses universitaires de Rennes, 2014;
 
-	<- Luca MASSIDDA, Atlante delle grandi esposizioni universali. Storia e geografia del medium espositivo, Milano, Franco Angeli, 2011.
-	
-	<- Anna PELLEGRINO, “Macchine come fate”. Gli operai italiani alle Esposizioni Universali 1851-1911, Milano, Guerini e Associati, 2011.
 
 2024_OggettiTotali
 
